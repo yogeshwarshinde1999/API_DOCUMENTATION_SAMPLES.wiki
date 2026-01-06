@@ -5,5 +5,7 @@ Each section documents available endpoints, required and optional fields, reques
 This reference is intended to be used alongside higher-level guides and integration tutorials. Readers are expected to have experience with REST APIs, HTTP methods, and JSON payloads.
 # Authentication
 Use Stripe [API Keys](https://docs.stripe.com/keys) to authenticate API requests.
+Test mode prefix starts with sk_test_.
+Live (production) prefix  starts with sk_live_.
 
 
