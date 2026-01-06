@@ -6,6 +6,7 @@ This reference is intended to be used alongside higher-level guides and integrat
 # Authentication
 Use Stripe [API Keys](https://docs.stripe.com/keys) to authenticate API requests.
 Test mode prefix starts with sk_test_.
+
 Live (production) prefix  starts with sk_live_.
 
 
